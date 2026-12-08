@@ -1,0 +1,10 @@
+line-length = 100
+
+[lint]
+select = ["E", "W", "F", "Q", "I"]
+
+[lint.flake8-quotes]
+inline-quotes = "single"
+
+[lint.isort]
+known-first-party = ["src"]
